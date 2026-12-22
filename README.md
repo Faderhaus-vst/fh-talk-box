@@ -4,6 +4,8 @@ A talk box (VST3, Windows) by Faderhaus. A synth (MIDI) or an instrument on the 
 a plastic tube and the shape of your mouth: the plugin tracks the vocal formants of your voice (LPC, every ~4 ms) and
 filters the carrier with them - the wet, "talking" sound that differs from a filter-bank vocoder.
 
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/Z6C22C3YPM)
+
 - **Carrier:** Synth (Saw, Square, Pulse, Brass; mono with glide or poly; octave) or Sidechain (guitar, keys).
 - **Mouth:** resonance (formant sharpness), vowel (pushes vowel peaks over the valleys), tube (hollow resonances,
   darker), consonants (mic bleed of S/T/K).
